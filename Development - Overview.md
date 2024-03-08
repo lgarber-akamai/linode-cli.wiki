@@ -1,5 +1,3 @@
-# Development - Overview
-
 The following section outlines the core functions of the Linode CLI.
 
 ## OpenAPI Specification Parsing

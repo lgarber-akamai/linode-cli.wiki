@@ -1,5 +1,3 @@
-# Development - Testing
-
 ## Running the Tests
 
 Running the tests locally is simple. The only requirements are that you export Linode API token as `LINODE_CLI_TOKEN`::

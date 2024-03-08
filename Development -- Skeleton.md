@@ -1,5 +1,3 @@
-# Development - Skeleton
-
 The following section outlines the purpose of each file in the CLI.
 
 * `linode-cli`

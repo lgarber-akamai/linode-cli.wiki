@@ -1,5 +1,3 @@
-# Development - Setup
-
 The following guide outlines to the process for setting up the Linode CLI for development.
 
 ## Cloning the Repository
