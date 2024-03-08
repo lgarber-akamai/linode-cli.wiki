@@ -1,4 +1,4 @@
-# Index
+### Index
 
 - [Installation](./Installation)
 - [Configuration](./Configuration)
