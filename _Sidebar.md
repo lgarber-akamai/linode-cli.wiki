@@ -5,7 +5,7 @@ Linode CLI Wiki Index
 - [Usage](./Usage)
 - [Output](./Output)
 - [Plugins](./Plugins)
-- Development
+- [Development](./Development%20-%20Index)
   - [Overview](./Development%20-%20Overview)
   - [Skeleton](./Development%20-%20Skeleton)
   - [Setup](./Development%20-%20Setup)
