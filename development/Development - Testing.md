@@ -1,4 +1,12 @@
-## Running the Tests
+This page gives an overview of how to run the various test suites for the Linode CLI.
+
+Before running any tests, built and installed the Linode CLI with your changes using `make install`.
+
+## Running Unit Tests
+
+Unit tests can be run using the `testunit` Makefile target.
+
+## Running Integration Tests
 
 Running the tests locally is simple. The only requirements are that you export Linode API token as `LINODE_CLI_TOKEN`::
 ```bash
