@@ -1,4 +1,4 @@
-# Linode CLI Development Setup Guide
+# Development - Setup
 
 The following guide outlines to the process for setting up the Linode CLI for development.
 

@@ -1,4 +1,4 @@
-# Linode CLI Development Guide
+# Development - Index
 
 This guide will help you get started developing against and contributing to the Linode CLI.
 
