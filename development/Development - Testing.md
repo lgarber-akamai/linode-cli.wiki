@@ -4,7 +4,7 @@ Before running any tests, built and installed the Linode CLI with your changes u
 
 ## Running Unit Tests
 
-Unit tests can be run using the `testunit` Makefile target.
+Unit tests can be run using the `make testunit` Makefile target.
 
 ## Running Integration Tests
 
