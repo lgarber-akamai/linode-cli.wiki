@@ -1,5 +1,3 @@
-Linode CLI Wiki Index
-
 - [Installation](./Installation)
 - [Configuration](./Configuration)
 - [Usage](./Usage)
